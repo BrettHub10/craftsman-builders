@@ -45,6 +45,13 @@ h3{font-size:1.4rem}
 .switch label{padding:.6rem .85rem;font-weight:600;line-height:1;color:var(--ink);cursor:pointer}
 #ba-before:checked~figcaption label[for=ba-before],#ba-after:checked~figcaption label[for=ba-after]{background:var(--ink);color:#fff}
 #ba-before:focus-visible~figcaption .switch,#ba-after:focus-visible~figcaption .switch{outline:3px solid var(--gold-dk);outline-offset:2px}
+.hero-img{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;object-position:38% 50%;border-radius:6px}
+.feature img{width:100%;height:auto;border-radius:6px}
+.feature figcaption{margin-top:.8rem;color:var(--mid)}
+.feature strong{color:var(--ink)}
+.case{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:4rem;align-items:center;margin-top:5rem}
+.case h3{font-size:1.75rem}
+.case p{margin-top:1rem;color:var(--mid)}
 .st{transition:opacity .45s}
 #ba-before:checked~.art .after,#ba-after:checked~.art .before{opacity:0}
 .art svg *{vector-effect:non-scaling-stroke}
@@ -79,7 +86,7 @@ h3{font-size:1.4rem}
 
 .sec-head{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:end;margin-bottom:3rem}
 .sec-head p,.lede{color:var(--mid);font-size:1.12rem;max-width:36em}
-#services,#faq{background:var(--band)}
+#services,#about,#faq{background:var(--band)}
 .services{display:grid;grid-template-columns:1fr 1fr;column-gap:4rem}
 .services li{border-top:1px solid #bfb8aa;padding:1.75rem 0 2rem}
 .services p{color:var(--mid);margin-top:.5rem}
@@ -91,6 +98,7 @@ h3{font-size:1.4rem}
 .letter p+p{margin-top:1rem}
 .record{margin-top:2.25rem}
 .record div{display:grid;grid-template-columns:5rem 1fr;padding:.8rem 0;border-top:1px solid var(--line)}
+#about .record div{border-color:#bfb8aa}
 .record dt{font:400 1.1rem/1.5 var(--serif);color:var(--gold-dk)}
 
 #process{background:var(--ink);color:#f5f3ef}
@@ -142,7 +150,7 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0}
   .nav-links.mobile-open{display:flex}
   .nav-links a{display:block;padding:.85rem 0}
   .nav-links .nav-cta{text-align:center}
-  .hero-grid,.contact-grid{grid-template-columns:minmax(0,1fr);gap:2.75rem}
+  .hero-grid,.contact-grid,.case{grid-template-columns:minmax(0,1fr);gap:2.75rem}
   .about-grid{gap:2.5rem}
   .sec-head{grid-template-columns:1fr;gap:1rem}
   .steps{grid-template-columns:1fr 1fr}
