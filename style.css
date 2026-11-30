@@ -2,7 +2,7 @@
    Craftsman Builders LLC — style.css
    ============================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+/* Fonts are loaded via <link> in index.html */
 
 /* ---------- Reset & Base ---------- */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -755,7 +755,7 @@ img { display: block; max-width: 100%; }
 /* ---------- Contact ---------- */
 #contact {
   padding: 100px 0;
-  background: var(--black);
+  background: var(--surface1);
 }
 
 .contact-grid {
@@ -818,7 +818,7 @@ img { display: block; max-width: 100%; }
 
 /* Form */
 .contact-form {
-  background: var(--surface1);
+  background: var(--black);
   border-radius: var(--radius);
   border: 1px solid rgba(28,26,24,0.1);
   padding: 2.5rem;
@@ -1019,3 +1019,48 @@ footer {
   .hero-btns { flex-direction: column; }
   .btn-primary, .btn-secondary { text-align: center; justify-content: center; }
 }
+
+/* ---------- Clickable contact details / nav phone ---------- */
+a.contact-detail-value { display: block; transition: color var(--transition); }
+a.contact-detail-value:hover { color: var(--gold); }
+.footer-copy a { color: inherit; }
+.footer-copy a:hover { color: var(--gold); }
+.nav-links a.nav-phone { color: var(--gold); font-weight: 600; }
+@media (max-width: 1000px) and (min-width: 721px) { .nav-links li:has(.nav-phone) { display: none; } }
+
+/* ---------- FAQ ---------- */
+#faq { padding: 100px 0; background: var(--black); }
+.faq-header { text-align: center; margin-bottom: 3rem; }
+.faq-header .gold-line { margin-left: auto; margin-right: auto; }
+.faq-list { max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 0.75rem; }
+.faq-item {
+  background: var(--surface1);
+  border: 1px solid rgba(28,26,24,0.08);
+  border-radius: var(--radius);
+  padding: 0 1.5rem;
+}
+.faq-item summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 1.15rem 2rem 1.15rem 0;
+  font-weight: 600;
+  color: var(--white);
+  position: relative;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: '+';
+  position: absolute; right: 0; top: 50%;
+  transform: translateY(-50%);
+  color: var(--gold); font-size: 1.4rem; font-weight: 400;
+  transition: transform var(--transition);
+}
+.faq-item[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.faq-item p { padding: 0 0 1.25rem; color: var(--silver); line-height: 1.7; }
+
+/* ---------- Form status ---------- */
+.form-status { margin-top: 1rem; padding: 0.9rem 1rem; border-radius: var(--radius); font-size: 0.9rem; display: none; }
+.form-status.ok { display: block; background: rgba(60,130,70,0.12); color: #2f6b3a; }
+.form-status.err { display: block; background: rgba(170,50,40,0.10); color: #8a2a22; }
+.form-submit[disabled] { opacity: 0.6; cursor: wait; }
+.hp-field { position: absolute; left: -9999px; }
