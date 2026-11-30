@@ -87,6 +87,7 @@ document.addEventListener('click', (e) => {
 // ---------- Contact form ----------
 const form = document.getElementById('contact-form');
 const statusEl = document.getElementById('form-status');
+if (form) { // service pages have no form
 const submitBtn = form.querySelector('.form-submit');
 
 function showStatus(kind, msg) {
@@ -152,6 +153,7 @@ form.addEventListener('submit', async (e) => {
     submitBtn.textContent = 'Send My Request';
   }
 });
+}
 
 // ---------- Animate on scroll (simple IntersectionObserver) ----------
 const observerOpts = { threshold: 0.12 };

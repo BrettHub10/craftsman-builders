@@ -40,6 +40,8 @@
         "telephone": "+1-603-235-9189",
         "email": "info@craftsmanbuildersllc.com",
         "priceRange": "$$",
+        "contactPoint": { "@type": "ContactPoint", "contactType": "estimates", "telephone": "+1-603-235-9189", "email": "info@craftsmanbuildersllc.com", "areaServed": "US-NH", "availableLanguage": "English" },
+        "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "17:00" },
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Bedford",
@@ -63,11 +65,11 @@
           "@type": "OfferCatalog",
           "name": "Construction services",
           "itemListElement": [
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Home Additions" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Decks & Patios" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "In-Law Suites" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Home Additions", "@id": "https://craftsmanbuildersllc.com/home-additions#service", "url": "https://craftsmanbuildersllc.com/home-additions" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Decks & Patios", "@id": "https://craftsmanbuildersllc.com/decks-patios#service", "url": "https://craftsmanbuildersllc.com/decks-patios" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "In-Law Suites", "@id": "https://craftsmanbuildersllc.com/in-law-suites-adu#service", "url": "https://craftsmanbuildersllc.com/in-law-suites-adu" } },
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Home Builds" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Renovations & Remodels" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Renovations & Remodels", "@id": "https://craftsmanbuildersllc.com/kitchen-bath-basement-remodeling#service", "url": "https://craftsmanbuildersllc.com/kitchen-bath-basement-remodeling" } },
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Projects" } }
           ]
         }
@@ -77,6 +79,8 @@
         "@id": "https://craftsmanbuildersllc.com/#barry",
         "name": "Barry Gifford",
         "jobTitle": "Founder",
+        "description": "Builder in Massachusetts and New Hampshire since 1990. Founded Barry Gifford Construction Co. in Westford, Massachusetts, then managed projects at All American Builders in Bedford and The Stabile Companies in Nashua.",
+        "knowsAbout": ["Home additions", "In-law suites", "Estimating", "Building permits", "Construction project management"],
         "worksFor": { "@id": "https://craftsmanbuildersllc.com/#business" },
         "image": "https://craftsmanbuildersllc.com/barry-headshot.jpg"
       },
@@ -214,6 +218,7 @@
   <section id="faq" aria-labelledby="faq-heading">
     <div class="wrap faq-wrap">
       <h2 id="faq-heading">Common questions</h2>
+      <p class="guides">Longer answers: <a href="/in-law-suites-adu">in-law suites and ADUs</a>, <a href="/home-additions">home additions</a>, <a href="/kitchen-bath-basement-remodeling">kitchens, baths and basements</a>, <a href="/decks-patios">decks and patios</a>.</p>
       <div>
         <details class="faq-item">
           <summary>Do you offer free estimates?</summary>
@@ -229,7 +234,7 @@
         </details>
         <details class="faq-item">
           <summary>Can you build an in-law suite or accessory dwelling unit (ADU) in NH?</summary>
-          <p>Yes. In-law suites are one of our core services. New Hampshire law allows one accessory dwelling unit on most single-family lots, but every town sets its own rules on size, parking and owner occupancy. We review your town&#x27;s requirements, plan the layout and handle approvals through final construction.</p>
+          <p>Yes. New Hampshire law requires towns with zoning to allow one accessory dwelling unit, attached or detached, by right wherever single-family homes are permitted. The default maximum is 950 square feet, and a town can’t set a cap below 750. Towns may require the owner to live in one of the units and up to one extra parking space. We plan the layout and handle approvals through final construction. <a href="/in-law-suites-adu">More on NH in-law suite rules</a></p>
         </details>
         <details class="faq-item">
           <summary>How far ahead should I plan?</summary>
@@ -280,7 +285,7 @@
       "name": "Can you build an in-law suite or accessory dwelling unit (ADU) in NH?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. In-law suites are one of our core services. New Hampshire law allows one accessory dwelling unit on most single-family lots, but every town sets its own rules on size, parking and owner occupancy. We review your town's requirements, plan the layout and handle approvals through final construction."
+        "text": "Yes. New Hampshire law requires towns with zoning to allow one accessory dwelling unit, attached or detached, by right wherever single-family homes are permitted. The default maximum is 950 square feet, and a town can’t set a cap below 750. Towns may require the owner to live in one of the units and up to one extra parking space. We plan the layout and handle approvals through final construction."
       }
     },
     {
@@ -373,6 +378,7 @@
     <div class="wrap foot">
       <img src="CB-Logo-champagne.svg" alt="Craftsman Builders, established 2025" width="210" height="210" loading="lazy" />
       <p>Craftsman Builders LLC<br>Bedford, New Hampshire</p>
+      <ul class="foot-links"><li><a href="/in-law-suites-adu">In-law suites and ADUs</a></li><li><a href="/home-additions">Home additions</a></li><li><a href="/kitchen-bath-basement-remodeling">Kitchens, baths and basements</a></li><li><a href="/decks-patios">Decks and patios</a></li></ul>
       <p><a href="tel:+16032359189" data-track="phone_click">(603) 235-9189</a><br><a href="mailto:info@craftsmanbuildersllc.com" data-track="email_click">info@craftsmanbuildersllc.com</a></p>
       <p>&copy; <span id="year">2026</span></p>
     </div>
