@@ -151,7 +151,7 @@
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const rad = Math.PI / 180;
   const cam = { az: 38, el: 33, view: 10, x: -0.6, y: 2.4, z: -1.6 };   // one fixed isometric view
-  let active = null, M, R, held = false, paused = still, visible = false, lastSwitch = 0, resumeAt = 0, raf = 0, prev = 0, W = 1, H = 1;
+  let active = null, M, R, held = false, auto = !still, visible = false, lastSwitch = 0, resumeAt = 0, raf = 0, prev = 0, W = 1, H = 1;
 
   function matrices() {
     const a = cam.az * rad, e = cam.el * rad;
@@ -220,12 +220,12 @@
   function frame(now) {
     raf = 0;
     const dt = Math.min((now - prev) / 1000 || 0, 0.3); prev = now;
-    if (!paused && !held && now > resumeAt && now - lastSwitch > 2800) select(order[(order.indexOf(active) + 1) % order.length], now);
+    if (auto && !held && now > resumeAt && now - lastSwitch > 2800) select(order[(order.indexOf(active) + 1) % order.length], now);
     const it = items[active];
     let moving = false;
     for (const n in parts) { const p = parts[n], g = it.on.includes(n) ? 1 : 0; p.h += (g - p.h) * (still ? 1 : 1 - Math.exp(-dt * 8)); if (Math.abs(g - p.h) > 0.01) moving = true; }
     matrices(); draw(); point();
-    if (visible && (moving || !paused)) kick();
+    if (visible && (moving || auto)) kick();
   }
   const kick = () => { if (!raf && visible) raf = requestAnimationFrame(frame); };
   function select(name, now) {
@@ -257,10 +257,6 @@
   canvas.addEventListener('click', (e) => { const n = under(e); if (n) { select(n); resumeAt = performance.now() + 6000; } });
   canvas.addEventListener('pointerleave', () => { if (held) release(); });
 
-  const toggle = root.querySelector('.spin');
-  const label = () => { toggle.textContent = paused ? 'Play' : 'Pause'; };
-  toggle.addEventListener('click', () => { paused = !paused; resumeAt = 0; lastSwitch = performance.now(); label(); kick(); });
-
   function size() {
     W = stage.clientWidth; H = stage.clientHeight;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -268,7 +264,6 @@
   }
   canvas.addEventListener('webglcontextlost', () => root.classList.remove('live'));
   root.classList.add('live');
-  label();
   new ResizeObserver(size).observe(stage);
   new IntersectionObserver((e) => { visible = e[0].isIntersecting; prev = lastSwitch = performance.now(); kick(); }, { threshold: 0.15 }).observe(stage);
   size();

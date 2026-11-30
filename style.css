@@ -67,7 +67,6 @@ h3{font-size:1.4rem}
 .model:not(.live){grid-template-columns:1fr}
 .model:not(.live) .pointer{display:none}
 .stage canvas{width:100%;height:100%;display:block}
-.spin{position:absolute;right:0;bottom:0;font:600 .95rem/1 var(--sans);color:#f5f3ef;background:var(--ink);border:1px solid #6b655d;border-radius:4px;padding:.7rem .9rem;cursor:pointer}
 .tag{display:none}
 .pointer{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
 .pointer path{fill:none;stroke:var(--champ);stroke-width:1.2}
@@ -155,7 +154,6 @@ footer{background:var(--ink);color:#f5f3ef;padding:2.5rem 0}
   .build{display:contents}
   .build h2{grid-row:1;margin:0}
   .build>div{grid-template-columns:108px 1fr}
-  .spin{right:1rem}
     .build ul{display:flex;flex-wrap:wrap;column-gap:1.1rem}
   .build button,.build .plain{font-size:1.08rem;padding:.4rem 0}
   .tag{display:block;position:absolute;left:0;top:0;pointer-events:none}
