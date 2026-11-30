@@ -9,7 +9,7 @@ const CONFIG = {
   // Web3Forms access key (free at https://web3forms.com — enter info@craftsmanbuildersllc.com,
   // the key is emailed to that inbox). It is safe to publish; it only allows sending to that inbox.
   // Until it's set, the form falls back to opening the visitor's email app.
-  web3formsKey: '',
+  web3formsKey: 'b1e9f088-094d-4c9f-906a-64484b34f9f8',
   // Google Analytics 4 measurement ID, e.g. 'G-XXXXXXXXXX'
   ga4Id: '',
   // Google Ads conversion tag, e.g. 'AW-123456789', plus the conversion labels
