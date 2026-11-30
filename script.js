@@ -11,7 +11,7 @@ const CONFIG = {
   // Until it's set, the form falls back to opening the visitor's email app.
   web3formsKey: 'b1e9f088-094d-4c9f-906a-64484b34f9f8',
   // Google Analytics 4 measurement ID, e.g. 'G-XXXXXXXXXX'
-  ga4Id: '',
+  ga4Id: 'G-BPSR831K0R',
   // Google Ads conversion tag, e.g. 'AW-123456789', plus the conversion labels
   // for each action (from Google Ads > Goals > Conversions).
   adsId: '',

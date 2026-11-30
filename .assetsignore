@@ -1,0 +1,7 @@
+# Files Cloudflare Workers must not serve publicly
+.git
+.gitignore
+.assetsignore
+docs
+wrangler.jsonc
+yard-sign-light-24x18.html
