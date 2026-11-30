@@ -136,12 +136,16 @@
 
   <section id="services" aria-labelledby="services-heading">
     <div class="wrap">
-      <h2 id="services-heading">What we build</h2>
-      <div class="build">
-        <div><h3>Add on</h3><ul><li>Home additions</li><li>Second stories</li><li>In-law suites</li></ul></div>
-        <div><h3>Outside</h3><ul><li>Decks</li><li>Patios</li></ul></div>
-        <div><h3>Remodel</h3><ul><li>Kitchens</li><li>Bathrooms</li><li>Basements</li></ul></div>
-        <div><h3>From scratch</h3><ul><li>Custom homes</li><li>Small commercial</li></ul></div>
+      <div class="model" id="model">
+        <div class="build">
+          <h2 id="services-heading">What we build</h2>
+          <div><h3>Add on</h3><ul><li><button type="button" data-part="additions" aria-pressed="false">Home additions</button></li><li><button type="button" data-part="second" aria-pressed="false">Second stories</button></li><li><button type="button" data-part="inlaw" aria-pressed="false">In-law suites</button></li></ul></div>
+          <div><h3>Outside</h3><ul><li><button type="button" data-part="decks" aria-pressed="false">Decks</button></li><li><button type="button" data-part="patios" aria-pressed="false">Patios</button></li></ul></div>
+          <div><h3>Remodel</h3><ul><li><button type="button" data-part="kitchens" aria-pressed="false">Kitchens</button></li><li><button type="button" data-part="bathrooms" aria-pressed="false">Bathrooms</button></li><li><button type="button" data-part="basements" aria-pressed="false">Basements</button></li></ul></div>
+          <div><h3>From scratch</h3><ul><li><button type="button" data-part="custom" aria-pressed="false">Custom homes</button></li><li class="plain">Small commercial</li></ul></div>
+        </div>
+        <div class="stage"><canvas role="img" aria-label="X-ray drawing of a house. The part of the house matching the selected service is highlighted."></canvas><span class="tag" aria-hidden="true"></span><button type="button" class="spin">Pause</button></div>
+        <svg class="pointer" aria-hidden="true"><path/><circle r="5"/></svg>
       </div>
     </div>
   </section>
@@ -156,27 +160,14 @@
     </div>
   </section>
 
-  <section id="second-story" aria-labelledby="second-heading">
+  <section id="earlier" aria-labelledby="earlier-heading">
     <div class="wrap">
-      <div class="case">
-        <div><h2 id="second-heading">A ranch becomes a two-story</h2>
-        <p>In 2015 Barry managed this second-story addition at All American Builders. The ranch lost its roof at the end of August. By November it was a two-story house.</p></div>
-        <!-- DRAFT: needs the OK of Barry, All American Builders and the homeowner before going live. -->
-        <figure class="plate">
-          <input type="radio" name="ba" id="ba-before" /><input type="radio" name="ba" id="ba-after" checked />
-          <div class="art"><svg viewBox="0 0 900 540" role="img" aria-label="Front elevation drawing of a house. Before: a one-story ranch. After: the same house with a full second story added."><path class="ground" d="M10 482H890"/><g class="st after"><path class="chim" d="M196 52h30v70h-30zM192 44h38v8h-38z"/><path class="roof" d="M38 292L60 244H150V292Z"/><path class="fascia" d="M38 288h112v8h-112z"/><g class="new"><path class="wall" d="M400 150H832V290H400Z"/><path class="bd" d="M400 160H832M400 170H832M400 180H832M400 190H832M400 200H832M400 210H832M400 220H832M400 230H832M400 240H832M400 250H832M400 260H832M400 270H832M400 280H832"/><path class="wall" d="M150 150H400V290H150Z"/><path class="bd" d="M150 160H400M150 170H400M150 180H400M150 190H400M150 200H400M150 210H400M150 220H400M150 230H400M150 240H400M150 250H400M150 260H400M150 270H400M150 280H400"/><path class="corner" d="M150 150h8v140h-8zM392 150h8v140h-8zM824 150h8v140h-8z"/><rect class="trim" x="207" y="181" width="136" height="82"/><rect class="glass" x="212" y="186" width="126" height="72"/><rect class="trim" x="251.5" y="186" width="5" height="72"/><rect class="trim" x="293.5" y="186" width="5" height="72"/><path class="mun" d="M226.0 186v72M240.0 186v72M212.0 204.0h42.0M212.0 240.0h42.0M268.0 186v72M282.0 186v72M254.0 204.0h42.0M254.0 240.0h42.0M310.0 186v72M324.0 186v72M296.0 204.0h42.0M296.0 240.0h42.0"/><path class="rail" d="M212 222.0h126"/><rect class="shut" x="184" y="181" width="21" height="82"/><path class="lou" d="M189 188h11v28.0h-11zM189 226.0h11v28.0h-11z"/><rect class="shut" x="345" y="181" width="21" height="82"/><path class="lou" d="M350 188h11v28.0h-11zM350 226.0h11v28.0h-11z"/><rect class="trim" x="535" y="181" width="58" height="82"/><rect class="glass" x="540" y="186" width="48" height="72"/><path class="mun" d="M556.0 186v72M572.0 186v72M540.0 204.0h48.0M540.0 240.0h48.0"/><path class="rail" d="M540 222.0h48"/><rect class="shut" x="512" y="181" width="21" height="82"/><path class="lou" d="M517 188h11v28.0h-11zM517 226.0h11v28.0h-11z"/><rect class="shut" x="595" y="181" width="21" height="82"/><path class="lou" d="M600 188h11v28.0h-11zM600 226.0h11v28.0h-11z"/><rect class="trim" x="711" y="181" width="58" height="82"/><rect class="glass" x="716" y="186" width="48" height="72"/><path class="mun" d="M732.0 186v72M748.0 186v72M716.0 204.0h48.0M716.0 240.0h48.0"/><path class="rail" d="M716 222.0h48"/><rect class="shut" x="688" y="181" width="21" height="82"/><path class="lou" d="M693 188h11v28.0h-11zM693 226.0h11v28.0h-11z"/><rect class="shut" x="771" y="181" width="21" height="82"/><path class="lou" d="M776 188h11v28.0h-11zM776 226.0h11v28.0h-11z"/><path class="roof" d="M392 152L392 98H846L858 152Z"/><path class="sh" d="M392 109H850M392 120H850M392 131H850M392 142H850"/><path class="fascia" d="M392 148h466v8h-466z"/><path class="wall" d="M150 152L275 72L400 152Z"/><path class="bd" d="M259 82H291M244 92H306M228 102H322M212 112H338M197 122H353M181 132H369M166 142H384"/><path class="rake" d="M134 161L275 69L416 161"/><path class="rake in" d="M134 161L275 69L416 161"/><path class="roof" d="M392 292L404 258H470L486 292Z"/><path class="fascia" d="M392 288h94v8h-94z"/></g><path class="rail2" d="M150 290H392M486 290H832"/></g><g><path class="found" d="M52 440H832V482H52Z"/><rect class="glass" x="600" y="452" width="46" height="20"/><path class="rail" d="M623 452v20"/><path class="wall" d="M52 290H150V440H52Z"/><path class="bd" d="M52 300H150M52 310H150M52 320H150M52 330H150M52 340H150M52 350H150M52 360H150M52 370H150M52 380H150M52 390H150M52 400H150M52 410H150M52 420H150M52 430H150"/><rect class="trim" x="81" y="320" width="44" height="78"/><rect class="glass" x="86" y="325" width="34" height="68"/><path class="mun" d="M97.3 325v68M108.7 325v68M86.0 342.0h34.0M86.0 376.0h34.0"/><path class="rail" d="M86 359.0h34"/><rect class="shut" x="58" y="320" width="21" height="78"/><path class="lou" d="M63 327h11v26.0h-11zM63 363.0h11v26.0h-11z"/><rect class="shut" x="127" y="320" width="21" height="78"/><path class="lou" d="M132 327h11v26.0h-11zM132 363.0h11v26.0h-11z"/><path class="wall" d="M150 290H400V440H150Z"/><path class="bd" d="M150 300H400M150 310H400M150 320H400M150 330H400M150 340H400M150 350H400M150 360H400M150 370H400M150 380H400M150 390H400M150 400H400M150 410H400M150 420H400M150 430H400"/><path class="wall" d="M400 290H832V440H400Z"/><path class="bd" d="M400 300H832M400 310H832M400 320H832M400 330H832M400 340H832M400 350H832M400 360H832M400 370H832M400 380H832M400 390H832M400 400H832M400 410H832M400 420H832M400 430H832"/><path class="corner" d="M150 290h8v150h-8zM392 290h8v150h-8zM824 290h8v150h-8z"/><rect class="trim" x="207" y="320" width="136" height="82"/><rect class="glass" x="212" y="325" width="126" height="72"/><rect class="trim" x="251.5" y="325" width="5" height="72"/><rect class="trim" x="293.5" y="325" width="5" height="72"/><path class="mun" d="M226.0 325v72M240.0 325v72M212.0 343.0h42.0M212.0 379.0h42.0M268.0 325v72M282.0 325v72M254.0 343.0h42.0M254.0 379.0h42.0M310.0 325v72M324.0 325v72M296.0 343.0h42.0M296.0 379.0h42.0"/><path class="rail" d="M212 361.0h126"/><rect class="shut" x="184" y="320" width="21" height="82"/><path class="lou" d="M189 327h11v28.0h-11zM189 365.0h11v28.0h-11z"/><rect class="shut" x="345" y="320" width="21" height="82"/><path class="lou" d="M350 327h11v28.0h-11zM350 365.0h11v28.0h-11z"/><rect class="trim" x="535" y="320" width="58" height="82"/><rect class="glass" x="540" y="325" width="48" height="72"/><path class="mun" d="M556.0 325v72M572.0 325v72M540.0 343.0h48.0M540.0 379.0h48.0"/><path class="rail" d="M540 361.0h48"/><rect class="shut" x="512" y="320" width="21" height="82"/><path class="lou" d="M517 327h11v28.0h-11zM517 365.0h11v28.0h-11z"/><rect class="shut" x="595" y="320" width="21" height="82"/><path class="lou" d="M600 327h11v28.0h-11zM600 365.0h11v28.0h-11z"/><rect class="trim" x="711" y="320" width="58" height="82"/><rect class="glass" x="716" y="325" width="48" height="72"/><path class="mun" d="M732.0 325v72M748.0 325v72M716.0 343.0h48.0M716.0 379.0h48.0"/><path class="rail" d="M716 361.0h48"/><rect class="shut" x="688" y="320" width="21" height="82"/><path class="lou" d="M693 327h11v28.0h-11zM693 365.0h11v28.0h-11z"/><rect class="shut" x="771" y="320" width="21" height="82"/><path class="lou" d="M776 327h11v28.0h-11zM776 365.0h11v28.0h-11z"/><path class="recess" d="M400 290h76v150h-76z"/><rect class="trim" x="409" y="328" width="48" height="112"/><rect class="door" x="414" y="333" width="38" height="107"/><rect class="glass" x="420" y="339" width="26" height="14"/><path class="lou" d="M420 360h11v70h-11zM435 360h11v70h-11z"/><circle class="knob" cx="447" cy="392" r="2"/><rect class="trim" x="468" y="290" width="9" height="150"/><path class="step" d="M404 440h76v9h-76zM400 449h84v11h-84zM395 460h94v11h-94zM390 471h104v11h-104z"/><path class="hand" d="M470 404L498 446M498 446V482M470 404V440M476 413V444M482 422V452M488 431V462"/></g><g class="st before"><path class="chim" d="M86 186h34v66h-34zM82 178h42v8h-42z"/><path class="roof" d="M38 292L60 236H846L858 292Z"/><path class="sh" d="M48 247H850M48 258H850M48 269H850M48 280H850"/><path class="fascia" d="M38 288h820v8h-820z"/><path class="wall" d="M150 290L305 214L476 290Z"/><path class="bd" d="M286 224H326M266 234H350M245 244H372M225 254H394M205 264H417M184 274H439M164 284H462"/><path class="rake" d="M130 297L305 209L488 297"/><path class="rake in" d="M130 297L305 209L488 297"/></g><g class="st after"><path class="roof newr" d="M392 292L404 258H470L486 292Z"/><path class="fascia" d="M392 288h94v8h-94z"/></g><path class="shrub" d="M90 482c-10-15 3-27 15-24c3-15 24-15 30-2c15-4 24 12 15 26z"/><path class="shrub" d="M540 482c-7-10 2-18 10-16c2-10 16-10 20-1c10-3 16 8 10 17z"/><path class="shrub" d="M668 482c-8-11 2-20 11-18c2-11 18-11 22-1c11-3 18 9 11 19z"/><path class="shrub" d="M749 482c-9-13 3-23 13-21c3-13 21-13 26-1c13-4 21 10 13 22z"/><path class="shrub" d="M323 482c-8-11 2-20 11-18c2-11 18-11 22-1c11-3 18 9 11 19z"/></svg></div>
-          <figcaption>
-            <span>Drawn from job photos. Tan is new work.</span>
-            <span class="switch"><label for="ba-before">Before</label><label for="ba-after">After</label></span>
-          </figcaption>
-        </figure>
-      </div>
-      <!-- DRAFT: Barry to confirm project type, year and company; homeowner OK needed. Photo is retouched and styled. -->
+      <!-- DRAFT: Barry to confirm project type, year and company; homeowner OK needed. -->
       <div class="case flip">
         <img src="kitchen-2017.jpg" alt="Compact kitchen with wood cabinets and granite counters in an addition Barry worked on, finished in 2017" width="1448" height="1086" loading="lazy" />
-        <div><h2>An addition with its own kitchen</h2>
+        <div><h2 id="earlier-heading">An addition with its own kitchen</h2>
         <p>Dug, framed and finished between October 2016 and February 2017. Wood cabinets, granite counters and a separate heat pump.</p>
-        <p class="note">Photo retouched and styled.</p></div>
+        </div>
       </div>
     </div>
   </section>
@@ -388,5 +379,6 @@
   </div>
 
   <script src="script.js"></script>
+  <script src="house3d.js"></script>
 </body>
 </html>
