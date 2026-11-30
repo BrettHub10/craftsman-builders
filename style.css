@@ -54,6 +54,10 @@ h3{font-size:1.4rem}
 .feature strong{color:var(--ink)}
 .case{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:4rem;align-items:center;}
 .case p{margin-top:1rem;color:var(--mid)}
+.case+.case{margin-top:5rem}
+.case.flip{grid-template-columns:minmax(0,1fr) minmax(0,.62fr)}
+.case img{width:100%;height:auto;border-radius:6px}
+.case .note{font-size:.92rem}
 .st{transition:opacity .45s}
 #ba-before:checked~.art .after,#ba-after:checked~.art .before{opacity:0}
 .art svg *{vector-effect:non-scaling-stroke}
@@ -152,7 +156,7 @@ footer{background:var(--ink);color:#f5f3ef;padding:2.5rem 0}
   .nav-links.mobile-open{display:flex}
   .nav-links a{display:block;padding:.85rem 0}
   .nav-links .nav-cta{text-align:center}
-  .hero-grid,.contact-grid,.case{grid-template-columns:minmax(0,1fr);gap:2.75rem}
+  .hero-grid,.contact-grid,.case,.case.flip{grid-template-columns:minmax(0,1fr);gap:2.75rem}
   .about-grid{gap:2.5rem}
   .sec-head{grid-template-columns:1fr;gap:1rem}
   .steps,.build{grid-template-columns:1fr 1fr}
