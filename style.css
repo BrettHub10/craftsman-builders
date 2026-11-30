@@ -1,11 +1,11 @@
 /* Craftsman Builders LLC: drawing-set design */
-:root{--ink:#15191c;--mid:#545d64;--line:#c3cacf;--paper:#fff;--sheet:#f3f5f6;--red:#c2301c;--red-dk:#9d2414;--sans:'Overpass',Arial,sans-serif;--mono:'Overpass Mono',Consolas,monospace}
+:root{--ink:#141414;--mid:#555552;--line:#cccbc7;--paper:#fff;--sheet:#f6f6f4;--gold:#a8782a;--gold-lt:#c49235;--gold-dk:#85601f;--sans:'Overpass',Arial,sans-serif;--mono:'Overpass Mono',Consolas,monospace}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}
 body{font:400 1.0625rem/1.6 var(--sans);color:var(--ink);background:var(--paper)}
 img,svg{display:block;max-width:100%}
 a{color:inherit;text-underline-offset:.2em}
-:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+:focus-visible{outline:3px solid var(--gold-dk);outline-offset:3px}
 .wrap{width:min(1240px,100% - 3rem);margin-inline:auto}
 .skip{position:absolute;left:-9999px}
 .skip:focus{left:1rem;top:1rem;z-index:99;background:#fff;padding:.75rem 1rem}
@@ -25,8 +25,8 @@ h2{font-size:clamp(1.9rem,3.4vw,2.75rem)}
 .nav-links a{text-decoration:none}
 .nav-links a:hover{text-decoration:underline}
 .nav-phone{font-weight:700;white-space:nowrap}
-.nav-cta,.btn,.form-submit{background:var(--red);color:#fff;font:700 1.0625rem/1 var(--sans);padding:1rem 1.3rem .9rem;border:0;border-radius:0;text-decoration:none;display:inline-block;cursor:pointer}
-.nav-cta:hover,.btn:hover,.form-submit:hover{background:var(--red-dk)}
+.nav-cta,.btn,.form-submit{background:var(--gold-lt);color:var(--ink);font:700 1.0625rem/1 var(--sans);padding:1rem 1.3rem .9rem;border:0;border-radius:0;text-decoration:none;display:inline-block;cursor:pointer}
+.nav-cta:hover,.btn:hover,.form-submit:hover{background:var(--ink);color:#fff}
 .hamburger{display:none;width:48px;height:48px;background:none;border:0;padding:12px;cursor:pointer}
 .hamburger span{display:block;height:2px;background:var(--ink);margin:5px 0}
 
@@ -41,12 +41,12 @@ h2{font-size:clamp(1.9rem,3.4vw,2.75rem)}
 .drawing svg{width:100%;height:auto}
 .drawing figcaption{display:flex;justify-content:space-between;gap:.25rem 1rem;flex-wrap:wrap;border-top:1px solid var(--ink);margin-top:1.25rem;padding-top:.7rem;font:.85rem/1.5 var(--mono);color:var(--mid)}
 .ink,.new{fill:none;stroke:var(--ink);stroke-width:1.5}
-.new{stroke:var(--red);stroke-width:1.8}
+.new{stroke:var(--gold);stroke-width:1.8}
 .heavy{stroke-width:5}
 .thin{stroke-width:.8}
 .cut{fill:var(--ink)}
-.cut-new{fill:var(--red)}
-.hatch{fill:none;stroke:#9aa4aa;stroke-width:.8}
+.cut-new{fill:var(--gold)}
+.hatch{fill:none;stroke:#a9a7a2;stroke-width:.8}
 .dim path,.note path{fill:none;stroke:var(--mid);stroke-width:1}
 .dim text,.note text{font:15px var(--mono);fill:var(--mid)}
 .dim text,.note text{paint-order:stroke;stroke:#fff;stroke-width:6px}
@@ -64,8 +64,8 @@ table{width:100%;border-collapse:collapse;text-align:left}
 .schedule thead th{font:400 .85rem/1.4 var(--mono);color:var(--mid);padding-block:.6rem;border-bottom:2px solid var(--ink)}
 .schedule tbody th{font-size:1.2rem;line-height:1.3;width:20%}
 .schedule .no{font:700 1.2rem/1.3 var(--mono);width:64px;text-align:center}
-.schedule tr:target{background:#fdeeea}
-.schedule tr:target .no{color:var(--red)}
+.schedule tr:target{background:#f7f0e2}
+.schedule tr:target .no{color:var(--gold-dk)}
 
 /* process */
 .gantt{table-layout:fixed;margin-top:2.5rem;border-top:2px solid var(--ink)}
@@ -77,7 +77,7 @@ table{width:100%;border-collapse:collapse;text-align:left}
 .gantt small{display:block;font-weight:400;font-size:.95rem;color:var(--mid)}
 .gantt td{border-left:1px solid var(--line);position:relative}
 .gantt .on::before{content:"";position:absolute;inset:34% -1px;background:var(--ink)}
-.gantt .build .on::before{background:var(--red)}
+.gantt .build .on::before{background:var(--gold)}
 .gantt i{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 
 /* about */
@@ -98,7 +98,7 @@ table{width:100%;border-collapse:collapse;text-align:left}
 .faq-item:last-of-type{border-bottom:1px solid var(--ink)}
 .faq-item summary{padding:1.1rem 2.5rem 1.1rem 0;font-weight:700;font-size:1.15rem;cursor:pointer;list-style:none;position:relative}
 .faq-item summary::-webkit-details-marker{display:none}
-.faq-item summary::after{content:"+";position:absolute;right:.4rem;top:1rem;font:400 1.5rem/1.2 var(--mono);color:var(--red)}
+.faq-item summary::after{content:"+";position:absolute;right:.4rem;top:1rem;font:400 1.5rem/1.2 var(--mono);color:var(--gold-dk)}
 .faq-item[open] summary::after{content:"\2212"}
 .faq-item p{padding:0 2.5rem 1.4rem 0;color:var(--mid);max-width:64ch}
 
@@ -111,10 +111,10 @@ table{width:100%;border-collapse:collapse;text-align:left}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .form-group{margin-bottom:1.1rem}
 .form-group label{display:block;font-weight:700;margin-bottom:.35rem}
-.form-group input,.form-group select,.form-group textarea{width:100%;font:inherit;color:inherit;padding:.75rem .8rem;border:1px solid #79838a;border-radius:0;background:#fff}
+.form-group input,.form-group select,.form-group textarea{width:100%;font:inherit;color:inherit;padding:.75rem .8rem;border:1px solid #7d7b76;border-radius:0;background:#fff}
 .form-group textarea{min-height:140px;resize:vertical}
-::placeholder{color:#6b757c;opacity:1}
-.req{color:var(--red)}
+::placeholder{color:#6b6964;opacity:1}
+.req{color:var(--gold-dk)}
 .form-submit{width:100%}
 .form-submit[disabled]{opacity:.6;cursor:wait}
 .form-status{display:none;margin-top:1rem;padding:.9rem 1rem}
@@ -174,6 +174,6 @@ footer{padding:0 0 2.5rem}
   .titleblock>div{border-left:0;border-top:1px solid var(--ink)}
   .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:30}
   .callbar a{padding:1.2rem .5rem 1.1rem;text-align:center;font-weight:700;line-height:1;color:#fff;background:var(--ink);text-decoration:none}
-  .callbar a+a{background:var(--red)}
+  .callbar a+a{background:var(--gold-lt);color:var(--ink)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
