@@ -6,7 +6,7 @@
   <title>Craftsman Builders LLC | Home Additions, Decks &amp; Remodels — Bedford, NH</title>
   <meta name="description" content="Bedford, NH contractor with 35+ years of experience. Home additions, decks, in-law suites, renovations and custom builds across southern New Hampshire. Free estimates — call (603) 235-9189." />
   <link rel="canonical" href="https://craftsmanbuildersllc.com/" />
-  <meta name="theme-color" content="#a8782a" />
+  <meta name="theme-color" content="#ffffff" />
 
   <!-- Open Graph / social previews -->
   <meta property="og:type" content="website" />
@@ -22,7 +22,7 @@
   <!-- Fonts: preconnect + link (faster than the old CSS @import) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700;800&amp;family=Overpass+Mono:wght@400;700&amp;display=swap" />
 
   <!-- Structured data: tells Google + AI assistants exactly who/what/where -->
   <script type="application/ld+json">
@@ -97,413 +97,210 @@
   <link rel="icon" type="image/png" sizes="192x192" href="favicon/android-chrome-192x192.png" />
   <link rel="icon" type="image/png" sizes="512x512" href="favicon/android-chrome-512x512.png" />
   <link rel="stylesheet" href="style.css" />
-  <style>
-    /* Fade-in animation (used with JS observer) */
-    .fade-in {
-      opacity: 0;
-      transform: translateY(28px);
-      transition: opacity 0.6s ease, transform 0.6s ease;
-    }
-    .fade-in.visible {
-      opacity: 1;
-      transform: none;
-    }
-    .fade-in:nth-child(2) { transition-delay: 0.1s; }
-    .fade-in:nth-child(3) { transition-delay: 0.2s; }
-    .fade-in:nth-child(4) { transition-delay: 0.3s; }
-    .fade-in:nth-child(5) { transition-delay: 0.4s; }
-    .fade-in:nth-child(6) { transition-delay: 0.5s; }
-  </style>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- ========== NAVIGATION ========== -->
-  <nav id="navbar" role="navigation" aria-label="Main navigation">
-    <div class="container nav-inner">
-
-      <a href="#hero" class="nav-logo" aria-label="Craftsman Builders LLC — home">
-        <img src="CB-Logo.svg" alt="Craftsman Builders LLC" class="nav-logo-img" />
-        <div>
-          <span class="nav-logo-name">Craftsman Builders LLC</span>
-          <span class="nav-logo-tag">Bedford, New Hampshire</span>
-        </div>
+  <nav id="navbar" aria-label="Main navigation">
+    <div class="wrap nav-inner">
+      <a href="#hero" class="brand" aria-label="Craftsman Builders LLC, home">
+        <img src="CB-Logo.svg" alt="" width="64" height="64" />
+        <span>Craftsman Builders LLC<small>Bedford, New Hampshire</small></span>
       </a>
-
       <ul class="nav-links" id="nav-links">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#why">Why Us</a></li>
-        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#services">Projects</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#about">Barry</a></li>
+        <li><a href="#faq">Questions</a></li>
         <li><a href="tel:+16032359189" class="nav-phone" data-track="phone_click">(603) 235-9189</a></li>
-        <li><a href="#contact" class="nav-cta">Free Estimate</a></li>
+        <li><a href="#contact" class="nav-cta">Free estimate</a></li>
       </ul>
-
-      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
     </div>
   </nav>
 
-  <!-- ========== HERO ========== -->
+  <main id="main">
   <section id="hero" aria-labelledby="hero-heading">
-    <div class="hero-bg" aria-hidden="true"></div>
-    <div class="container">
-      <div class="hero-grid">
-
-        <div class="hero-content">
-          <div class="hero-badge">Now Accepting New Projects in NH</div>
-
-          <h1 class="hero-title" id="hero-heading">
-            Quality Construction,<br>
-            <span>Built to Last.</span>
-          </h1>
-
-          <p class="hero-desc">
-            Craftsman Builders LLC brings over 35 years of hands-on New Hampshire construction experience to every project — from home additions and decks to in-law suites and custom builds.
-          </p>
-
-          <div class="hero-btns">
-            <a href="#contact" class="btn-primary">Get a Free Estimate</a>
-            <a href="tel:+16032359189" class="btn-secondary" data-track="phone_click">Call (603) 235-9189</a>
-          </div>
-
-          <div class="hero-stats" aria-label="Key facts">
-            <div>
-              <div class="hero-stat-num">35+</div>
-              <div class="hero-stat-label">Years Experience</div>
-            </div>
-            <div>
-              <div class="hero-stat-num">NH</div>
-              <div class="hero-stat-label">Statewide Service</div>
-            </div>
-            <div>
-              <div class="hero-stat-num">3</div>
-              <div class="hero-stat-label">Companies Founded</div>
-            </div>
+    <div class="wrap">
+      <div class="hero-top">
+        <h1 id="hero-heading">Additions, decks and in-law suites, built by Barry Gifford.</h1>
+        <div class="hero-side">
+          <p>Barry has been building in New Hampshire since 1990. Your estimate, your permits and your job are handled by the same person.</p>
+          <div class="actions">
+            <a href="#contact" class="btn">Get a free estimate</a>
+            <a href="tel:+16032359189" class="btn-line" data-track="phone_click">Call (603) 235-9189</a>
           </div>
         </div>
-
-        <div class="hero-image-wrap">
-          <img src="CraftsmanBuilders-House1.jpg" alt="Custom home built by Craftsman Builders LLC in New Hampshire" class="hero-image" width="1024" height="643" fetchpriority="high" />
-        </div>
-
       </div>
-    </div>
 
-    <div class="scroll-hint" aria-hidden="true">
-      <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-        <path d="M9 3v12M4 10l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      Scroll
+      <figure class="drawing">
+        <svg viewBox="0 0 1200 600" role="group" aria-label="Section drawing of a house showing an in-law suite, a kitchen remodel, an addition and a deck. Numbered marks link to each project type.">
+          <defs>
+            <pattern id="earth" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V10" class="hatch"/></pattern>
+            <pattern id="insul" width="16" height="12" patternUnits="userSpaceOnUse"><path d="M0 12Q4 0 8 6T16 0" class="hatch"/></pattern>
+          </defs>
+          <!-- ground -->
+          <path d="M20 470H100V520H340V572H670V560H860V470H1180V600H20Z" fill="url(#earth)"/>
+          <path d="M20 470H100M860 470H1180" class="ink"/>
+          <!-- in-law suite -->
+          <g class="ink">
+            <path d="M100 520V330H110V510H340V520Z" class="cut"/>
+            <path d="M80 338L220 238L340 324" class="heavy"/><path d="M92 340L220 250L340 336"/>
+            <path d="M110 335H340M110 460H340M110 470H340"/>
+            <rect x="140" y="368" width="46" height="60"/><path d="M163 368V428M140 398H186"/>
+            <rect x="255" y="374" width="44" height="86"/><circle cx="291" cy="420" r="2"/>
+          </g>
+          <rect x="112" y="323" width="226" height="11" fill="url(#insul)"/>
+          <!-- main house -->
+          <g class="ink">
+            <path d="M340 560V205H352V560ZM648 560V205H660V560Z" class="cut"/>
+            <path d="M318 218L500 72L682 218" class="heavy"/><path d="M336 218L500 88L664 218"/>
+            <path d="M352 205H648M352 328H648M352 338H648M352 460H648M352 470H648"/>
+            <path d="M500 88V205M420 152H580" class="thin"/>
+            <path d="M585 138V60H618V165M580 60H623"/>
+            <rect x="388" y="240" width="54" height="66"/><path d="M415 240V306M388 273H442"/>
+            <rect x="472" y="240" width="54" height="66"/><path d="M499 240V306M472 273H526"/>
+            <rect x="556" y="240" width="54" height="66"/><path d="M583 240V306M556 273H610"/>
+            <path d="M372 460V420H520V460M421 420V460M470 420V460M372 350H440V384H372ZM406 350V384M470 350H520V384H470Z"/>
+            <path d="M548 428H626V434H548ZM556 434V460M618 434V460"/>
+            <path d="M546 560V545H560V530H574V515H588V500H602V485H616V470"/>
+            <path d="M330 560H670V572H330Z" class="cut"/>
+          </g>
+          <rect x="353" y="193" width="294" height="11" fill="url(#insul)"/>
+          <!-- addition -->
+          <g class="new">
+            <path d="M848 560V300H860V560ZM660 552H860V560H660Z" class="cut-new"/>
+            <path d="M660 226L882 304" class="heavy"/><path d="M660 240L880 317"/>
+            <path d="M660 460H848M660 470H848M660 328H848"/>
+            <rect x="690" y="356" width="60" height="62"/><path d="M720 356V418M690 387H750"/>
+            <path d="M785 460V350H838V460M811 350V460"/>
+            <path d="M700 254V328M760 275V328M820 296V328" class="thin"/>
+          </g>
+          <!-- deck -->
+          <g class="new">
+            <path d="M860 452H1060V464H860Z"/><path d="M885 452V464M910 452V464M935 452V464M960 452V464M985 452V464M1010 452V464M1035 452V464" class="thin"/>
+            <path d="M862 398H1058M862 404H1058M1052 398V452M962 398V452"/>
+            <path d="M880 404V452M898 404V452M916 404V452M934 404V452M980 404V452M998 404V452M1016 404V452M1034 404V452" class="thin"/>
+            <path d="M956 464V540H968V464M1042 464V540H1054V464"/><path d="M946 540H978V556H946ZM1032 540H1064V556H1032Z" class="cut-new"/>
+          </g>
+          <!-- dimensions -->
+          <g class="dim">
+            <path d="M660 590H1060M660 578V596M860 566V596M1060 566V596M655 595L665 585M855 595L865 585M1055 595L1065 585"/>
+            <text x="760" y="584" text-anchor="middle">ADDITION</text><text x="912" y="584" text-anchor="middle">DECK</text>
+          </g>
+          <!-- notes -->
+          <g class="note">
+            <path d="M735 250L800 150H826"/><text x="834" y="146">New roof flashed</text><text x="834" y="166">into existing wall</text>
+            <path d="M1064 548H1088"/><text x="1094" y="544">Footings</text><text x="1094" y="564">below frost</text>
+            <path d="M150 328V204H136"/><text x="128" y="186" text-anchor="end">Insulated</text><text x="128" y="206" text-anchor="end">ceiling</text>
+          </g>
+          <!-- marks -->
+          <g class="marks">
+            <a href="#p1" aria-label="1, Home additions"><g><circle cx="770" cy="304" r="19"/><text x="770" y="311">1</text></g></a>
+            <a href="#p2" aria-label="2, Decks and patios"><g><circle cx="1005" cy="356" r="19"/><text x="1005" y="363">2</text></g></a>
+            <a href="#p3" aria-label="3, In-law suites"><g><circle cx="220" cy="290" r="19"/><text x="220" y="297">3</text></g></a>
+            <a href="#p4" aria-label="4, Renovations and remodels"><g><circle cx="587" cy="392" r="19"/><text x="587" y="399">4</text></g></a>
+            <a href="#p5" aria-label="5, Custom homes"><g><circle cx="500" cy="152" r="19"/><text x="500" y="159">5</text></g></a>
+          </g>
+        </svg>
+        <figcaption><span>Section through a typical addition. Red is new work. Illustration only, not to scale.</span><span>Pick a number to see that project.</span></figcaption>
+      </figure>
     </div>
   </section>
 
-  <!-- ========== SERVICES ========== -->
   <section id="services" aria-labelledby="services-heading">
-    <div class="container">
-      <div class="services-header">
-        <p class="section-label">What We Build</p>
-        <h2 class="section-title" id="services-heading">Our Services</h2>
-        <div class="gold-line" aria-hidden="true"></div>
-        <p class="section-subtitle">
-          From a new deck to a full in-law suite, we handle every phase — planning, permits, materials, and construction — so you don't have to.
-        </p>
-      </div>
-
-      <div class="services-grid" role="list">
-
-        <div class="service-card fade-in" role="listitem">
-          <div class="service-icon" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><polyline points="9 22 9 12 15 12 15 22"/>
-            </svg>
-          </div>
-          <h3 class="service-name">Home Additions</h3>
-          <p class="service-desc">Expand your living space with a seamlessly integrated addition. We handle structural planning, permitting, and construction from start to finish.</p>
-        </div>
-
-        <div class="service-card fade-in" role="listitem">
-          <div class="service-icon" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="14" width="20" height="6" rx="1"/><line x1="6" y1="14" x2="6" y2="8"/><line x1="18" y1="14" x2="18" y2="8"/><line x1="4" y1="8" x2="20" y2="8"/>
-            </svg>
-          </div>
-          <h3 class="service-name">Decks &amp; Patios</h3>
-          <p class="service-desc">Custom outdoor living spaces built to NH weather standards. Pressure-treated lumber, composite decking, or natural stone — your choice.</p>
-        </div>
-
-        <div class="service-card fade-in" role="listitem">
-          <div class="service-icon" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path d="M9 22V12h6v10"/><path d="M3 9v0M21 9v0"/>
-            </svg>
-          </div>
-          <h3 class="service-name">In-Law Suites</h3>
-          <p class="service-desc">Private, self-contained living quarters for family members. Full planning through town approvals, permits, and complete construction.</p>
-        </div>
-
-        <div class="service-card fade-in" role="listitem">
-          <div class="service-icon" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>
-            </svg>
-          </div>
-          <h3 class="service-name">Custom Builds</h3>
-          <p class="service-desc">Ground-up custom home construction tailored to your vision. We coordinate every trade and keep your project on schedule and on budget.</p>
-        </div>
-
-        <div class="service-card fade-in" role="listitem">
-          <div class="service-icon" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
-            </svg>
-          </div>
-          <h3 class="service-name">Renovations &amp; Remodels</h3>
-          <p class="service-desc">Kitchen, bathroom, basement — we modernize existing spaces with quality craftsmanship and minimal disruption to your daily life.</p>
-        </div>
-
-        <div class="service-card fade-in" role="listitem">
-          <div class="service-icon" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
-            </svg>
-          </div>
-          <h3 class="service-name">Commercial Projects</h3>
-          <p class="service-desc">Small commercial applications including office build-outs and tenant improvements. State and town approvals, professional project coordination.</p>
-        </div>
-
-      </div>
+    <div class="wrap">
+      <h2 id="services-heading">Project schedule</h2>
+      <p class="lede">Six kinds of work. What each one takes, and when to start the conversation.</p>
+      <table class="schedule">
+        <thead><tr><th scope="col">No.</th><th scope="col">Project</th><th scope="col">What we handle</th><th scope="col">Approvals</th><th scope="col">When to call</th></tr></thead>
+        <tbody>
+          <tr id="p1"><td class="no">1</td><th scope="row">Home additions</th><td data-l="We handle">Structural planning, permits and construction, tied into the house you have.</td><td data-l="Approvals">Building permit, plus a setback check with your town</td><td data-l="When to call">Winter, to build in spring</td></tr>
+          <tr id="p2"><td class="no">2</td><th scope="row">Decks and patios</th><td data-l="We handle">Pressure-treated, composite or natural stone, built for New Hampshire winters.</td><td data-l="Approvals">Building permit for most decks</td><td data-l="When to call">Before the spring rush</td></tr>
+          <tr id="p3"><td class="no">3</td><th scope="row">In-law suites</th><td data-l="We handle">Layout, town approval and full construction of a self-contained living space.</td><td data-l="Approvals">Building permit, plus your town's ADU rules</td><td data-l="When to call">Early. Town rules shape the plan</td></tr>
+          <tr id="p4"><td class="no">4</td><th scope="row">Renovations and remodels</th><td data-l="We handle">Kitchens, bathrooms and basements.</td><td data-l="Approvals">Depends on scope</td><td data-l="When to call">Any time of year</td></tr>
+          <tr id="p5"><td class="no">5</td><th scope="row">Custom homes</th><td data-l="We handle">Ground-up construction, with every trade coordinated for you.</td><td data-l="Approvals">Full town and state approvals</td><td data-l="When to call">As soon as you have land in mind</td></tr>
+          <tr id="p6"><td class="no">6</td><th scope="row">Small commercial</th><td data-l="We handle">Office build-outs and tenant improvements.</td><td data-l="Approvals">Town and state, by use</td><td data-l="When to call">Before you sign off on a layout</td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
-  <!-- ========== PORTFOLIO ========== -->
-  <section id="portfolio" aria-labelledby="portfolio-heading">
-    <div class="container">
-      <div class="portfolio-header fade-in">
-        <p class="section-label">Our Work</p>
-        <h2 class="section-title" id="portfolio-heading">Built by Hand, Built to Last</h2>
-        <div class="gold-line" aria-hidden="true"></div>
-        <p class="section-subtitle">A selection of completed projects across New Hampshire — additions, custom homes, decks, and more.</p>
-      </div>
-
-      <div class="portfolio-grid">
-
-        <div class="portfolio-item fade-in portfolio-item--large">
-          <div class="portfolio-placeholder">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-            <span>Home Addition — Bedford, NH</span>
-          </div>
-        </div>
-
-        <div class="portfolio-item fade-in">
-          <div class="portfolio-placeholder">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-            <span>Custom Deck</span>
-          </div>
-        </div>
-
-        <div class="portfolio-item fade-in">
-          <div class="portfolio-placeholder">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-            <span>In-Law Suite</span>
-          </div>
-        </div>
-
-        <div class="portfolio-item fade-in">
-          <div class="portfolio-placeholder">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-            <span>Kitchen Remodel</span>
-          </div>
-        </div>
-
-        <div class="portfolio-item fade-in">
-          <div class="portfolio-placeholder">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-            <span>Patio &amp; Outdoor Living</span>
-          </div>
-        </div>
-
-        <div class="portfolio-item fade-in portfolio-item--large">
-          <div class="portfolio-placeholder">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-            <span>Custom Home Build — Nashua, NH</span>
-          </div>
-        </div>
-
-      </div>
-
-      <p class="portfolio-note fade-in">More project photos coming soon. <a href="#contact">Contact us</a> to discuss your project.</p>
+  <section id="process" aria-labelledby="process-heading">
+    <div class="wrap">
+      <h2 id="process-heading">Start in winter, build in spring</h2>
+      <p class="lede">Planning, estimating and permitting take weeks. Do them while the ground is frozen and your job is on the schedule when it thaws.</p>
+      <table class="gantt">
+        <caption>Example schedule for a spring build. Yours depends on the project and your town.</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col">Dec</th><th scope="col">Jan</th><th scope="col">Feb</th><th scope="col">Mar</th><th scope="col">Apr</th><th scope="col">May</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Consult<small>Walk the site, talk through what you want</small></th><td class="on"><i>Yes</i></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row">Estimate<small>A detailed number, at no cost</small></th><td></td><td class="on"><i>Yes</i></td><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row">Permits<small>Drawings, applications, town approvals</small></th><td></td><td></td><td class="on"><i>Yes</i></td><td class="on"><i>Yes</i></td><td></td><td></td></tr>
+          <tr class="build"><th scope="row">Build<small>One schedule, every trade on it</small></th><td></td><td></td><td></td><td></td><td class="on"><i>Yes</i></td><td class="on"><i>Yes</i></td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
-  <!-- ========== ABOUT ========== -->
   <section id="about" aria-labelledby="about-heading">
-    <div class="container">
-      <div class="about-grid">
-
-        <div class="about-visual fade-in">
-          <div class="about-photo-wrap">
-            <img src="barry-headshot.jpg" alt="Barry Gifford, Founder of Craftsman Builders LLC" class="about-photo" width="480" height="480" loading="lazy" />
-          </div>
-          <div class="about-badge" aria-label="35 plus years of construction experience">
-            <div class="about-badge-num">35+</div>
-            <div class="about-badge-txt">Years in<br>Construction</div>
-          </div>
+    <div class="wrap about-grid">
+      <img src="barry-headshot.jpg" alt="Barry Gifford, founder of Craftsman Builders" width="480" height="480" loading="lazy" />
+      <div>
+        <h2 id="about-heading">A note from Barry</h2>
+        <!-- DRAFT: written for Barry, needs Barry's approval before going live. -->
+        <div class="letter">
+          <p>I started my first construction company in New Hampshire in 1990. After that I spent years managing projects for other builders: residential, commercial and municipal.</p>
+          <p>That work teaches you where jobs go wrong. It's usually on paper, long before anyone picks up a saw: a thin estimate, a missed permit, a trade nobody scheduled.</p>
+          <p>So I do that part myself. I price the job, handle your town, line up the trades and answer the phone.</p>
+          <p class="sig">Barry Gifford</p>
         </div>
-
-        <div class="about-text fade-in">
-          <p class="section-label">The Man Behind the Work</p>
-          <h2 class="section-title" id="about-heading">Meet Barry Gifford</h2>
-          <div class="gold-line" aria-hidden="true"></div>
-
-          <p>
-            Barry Gifford has been building in New Hampshire since 1990. What started as his own construction company grew into a distinguished career spanning residential, commercial, and municipal projects across the state.
-          </p>
-          <p>
-            With a background in budgeting, estimating, and contract management, Barry brings the rigor of a seasoned project manager to every job — while never losing sight of the craftsmanship that sets great work apart from ordinary work.
-          </p>
-          <p>
-            Now with Craftsman Builders LLC, Barry is returning to what he loves most: working directly with homeowners to bring their projects to life, on time and on budget.
-          </p>
-
-          <div class="timeline" aria-label="Career timeline">
-            <div class="timeline-item">
-              <div class="timeline-years">1990 – 2001</div>
-              <div class="timeline-role">CEO &amp; Founder</div>
-              <div class="timeline-company">Gifford Construction Corp.</div>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-years">2001 – 2018</div>
-              <div class="timeline-role">Construction Project Manager</div>
-              <div class="timeline-company">All American Builders — Bedford, NH</div>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-years">2018 – Present</div>
-              <div class="timeline-role">Senior Project Manager</div>
-              <div class="timeline-company">Stabile Companies — Nashua, NH</div>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-years">Now</div>
-              <div class="timeline-role">Founder</div>
-              <div class="timeline-company">Craftsman Builders LLC</div>
-            </div>
-          </div>
-
-          <div class="about-highlights" role="list" aria-label="Core capabilities">
-            <div class="about-highlight" role="listitem">Town &amp; state permits and approvals</div>
-            <div class="about-highlight" role="listitem">Structural and design planning</div>
-            <div class="about-highlight" role="listitem">Budgeting, estimating &amp; client contracts</div>
-            <div class="about-highlight" role="listitem">Sub-contractor coordination</div>
-            <div class="about-highlight" role="listitem">Site safety &amp; client satisfaction</div>
-          </div>
-        </div>
-
       </div>
+      <dl class="record">
+        <div><dt>1990</dt><dd>Founded Gifford Construction Corp.</dd></div>
+        <div><dt>2001</dt><dd>Construction project manager, All American Builders, Bedford</dd></div>
+        <div><dt>2018</dt><dd>Senior project manager, Stabile Companies, Nashua</dd></div>
+        <div><dt>2025</dt><dd>Founded Craftsman Builders LLC</dd></div>
+      </dl>
     </div>
   </section>
 
-  <!-- ========== WHY US ========== -->
-  <section id="why" aria-labelledby="why-heading">
-    <div class="container">
-      <div class="fade-in">
-        <p class="section-label">Why Craftsman Builders</p>
-        <h2 class="section-title" id="why-heading">The Craftsman Difference</h2>
-        <div class="gold-line" aria-hidden="true"></div>
-      </div>
-
-      <div class="why-grid" role="list">
-
-        <div class="why-card fade-in" role="listitem">
-          <div class="why-icon" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
-            </svg>
-          </div>
-          <div class="why-num">35+</div>
-          <div class="why-label">Years of Experience</div>
-          <p class="why-sub">Barry has been building in New Hampshire since 1990 — through every type of project and challenge imaginable.</p>
-        </div>
-
-        <div class="why-card fade-in" role="listitem">
-          <div class="why-icon" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-            </svg>
-          </div>
-          <div class="why-num" style="font-size:1.6rem;padding-top:0.3rem;">Licensed<br>&amp; Insured</div>
-          <div class="why-label">Your Project Is Protected</div>
-          <p class="why-sub">Full licensing and insurance coverage gives you peace of mind from the first nail to the final walkthrough.</p>
-        </div>
-
-        <div class="why-card fade-in" role="listitem">
-          <div class="why-icon" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
-            </svg>
-          </div>
-          <div class="why-num">NH</div>
-          <div class="why-label">Statewide Service</div>
-          <p class="why-sub">Based in Bedford and serving homeowners across New Hampshire — from the Seacoast to the North Country.</p>
-        </div>
-
-        <div class="why-card fade-in" role="listitem">
-          <div class="why-icon" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>
-            </svg>
-          </div>
-          <div class="why-num" style="font-size:1.6rem;padding-top:0.3rem;">Free<br>Estimate</div>
-          <div class="why-label">No Obligation Quote</div>
-          <p class="why-sub">Get a detailed, honest estimate for your project at no cost — no pressure, no surprises.</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== FAQ ========== -->
   <section id="faq" aria-labelledby="faq-heading">
-    <div class="container">
-      <div class="faq-header fade-in">
-        <p class="section-label">Common Questions</p>
-        <h2 class="section-title" id="faq-heading">Frequently Asked Questions</h2>
-        <div class="gold-line" aria-hidden="true"></div>
-      </div>
-      <div class="faq-list">
-        <details class="faq-item fade-in">
+    <div class="wrap faq-grid">
+      <h2 id="faq-heading">Before you call</h2>
+      <div>
+        <details class="faq-item">
           <summary>Do you offer free estimates?</summary>
           <p>Yes. Every project starts with a free, no-obligation estimate. Call (603) 235-9189 or use the form on this page, and Barry will follow up — typically within one business day.</p>
         </details>
-        <details class="faq-item fade-in">
+        <details class="faq-item">
           <summary>What areas of New Hampshire do you serve?</summary>
           <p>Craftsman Builders is based in Bedford, NH and works throughout southern New Hampshire, including Manchester, Nashua, Merrimack, Amherst, Goffstown, Hooksett and Londonderry. Larger projects elsewhere in the state are considered case by case.</p>
         </details>
-        <details class="faq-item fade-in">
+        <details class="faq-item">
           <summary>Do you handle building permits and town approvals?</summary>
           <p>Yes. We manage the permit and approval process with your town — drawings, applications, inspections and sign-off — as part of the project, so you don&#x27;t have to deal with it yourself.</p>
         </details>
-        <details class="faq-item fade-in">
+        <details class="faq-item">
           <summary>Can you build an in-law suite or accessory dwelling unit (ADU) in NH?</summary>
           <p>Yes. In-law suites are one of our core services. New Hampshire law allows one accessory dwelling unit on most single-family lots, but every town sets its own rules on size, parking and owner occupancy. We review your town&#x27;s requirements, plan the layout and handle approvals through final construction.</p>
         </details>
-        <details class="faq-item fade-in">
+        <details class="faq-item">
           <summary>Is winter a good time to plan an addition or deck?</summary>
           <p>Yes — winter is the best time to plan. Design, estimating and permitting take weeks, so starting in winter means your project is approved and on the schedule when the ground thaws, instead of waiting in the spring rush. Interior renovations can proceed year-round.</p>
         </details>
-        <details class="faq-item fade-in">
+        <details class="faq-item">
           <summary>Who will actually manage my project?</summary>
           <p>Barry Gifford, the founder, works directly with every client. He has built in New Hampshire since 1990 — running his own construction company and then managing residential, commercial and municipal projects for more than 15 years — and brings that project-management discipline to budgeting, scheduling and subcontractor coordination.</p>
         </details>
-        <details class="faq-item fade-in">
+        <details class="faq-item">
           <summary>What kinds of projects do you take on?</summary>
           <p>Home additions, decks and patios, in-law suites, kitchen, bathroom and basement renovations, custom home builds, and small commercial work such as office build-outs and tenant improvements.</p>
         </details>
       </div>
     </div>
-    <script type="application/ld+json">
+  </section>
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -567,65 +364,21 @@
   ]
 }
     </script>
-  </section>
 
-  <!-- ========== CONTACT ========== -->
   <section id="contact" aria-labelledby="contact-heading">
-    <div class="container">
-      <div class="contact-grid">
-
-        <div class="fade-in">
-          <p class="section-label">Get In Touch</p>
-          <h2 class="section-title" id="contact-heading">Start Your Project</h2>
-          <div class="gold-line" aria-hidden="true"></div>
-          <p class="contact-info-sub">
-            Ready to build? Tell us about your project and we'll get back to you promptly with a free, no-obligation estimate.
-          </p>
-
-          <div class="contact-detail">
-            <div class="contact-detail-icon" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
-              </svg>
-            </div>
-            <div>
-              <div class="contact-detail-label">Location</div>
-              <div class="contact-detail-value">Bedford, NH &amp; surrounding areas</div>
-            </div>
-          </div>
-
-          <div class="contact-detail">
-            <div class="contact-detail-icon" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.22 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.15a16 16 0 006.94 6.94l1.41-1.41a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/>
-              </svg>
-            </div>
-            <div>
-              <div class="contact-detail-label">Phone</div>
-              <a class="contact-detail-value" href="tel:+16032359189" data-track="phone_click">(603) 235-9189</a>
-            </div>
-          </div>
-
-          <div class="contact-detail">
-            <div class="contact-detail-icon" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
-              </svg>
-            </div>
-            <div>
-              <div class="contact-detail-label">Email</div>
-              <a class="contact-detail-value" href="mailto:info@craftsmanbuildersllc.com" data-track="email_click">info@craftsmanbuildersllc.com</a>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="fade-in">
-          <form class="contact-form" id="contact-form" novalidate aria-label="Free estimate request form">
+    <div class="wrap contact-grid">
+      <div>
+        <h2 id="contact-heading">Tell Barry what you want to build</h2>
+        <p class="lede">You'll hear back from Barry, typically within one business day. The estimate is free.</p>
+        <p class="big"><a href="tel:+16032359189" data-track="phone_click">(603) 235-9189</a></p>
+        <p><a href="mailto:info@craftsmanbuildersllc.com" data-track="email_click">info@craftsmanbuildersllc.com</a></p>
+        <p class="area">Based in Bedford. Working in Manchester, Nashua, Merrimack, Amherst, Goffstown, Hooksett, Londonderry and nearby towns.</p>
+      </div>
+      <form class="contact-form" id="contact-form" novalidate aria-label="Free estimate request form">
 
             <div class="form-row">
               <div class="form-group">
-                <label for="name">Full Name <span aria-hidden="true" style="color:var(--gold)">*</span></label>
+                <label for="name">Full Name <span aria-hidden="true" class="req">*</span></label>
                 <input type="text" id="name" name="name" placeholder="Jane Smith" required autocomplete="name" />
               </div>
               <div class="form-group">
@@ -635,7 +388,7 @@
             </div>
 
             <div class="form-group">
-              <label for="email">Email Address <span aria-hidden="true" style="color:var(--gold)">*</span></label>
+              <label for="email">Email Address <span aria-hidden="true" class="req">*</span></label>
               <input type="email" id="email" name="email" placeholder="jane@example.com" required autocomplete="email" />
             </div>
 
@@ -654,7 +407,7 @@
             </div>
 
             <div class="form-group">
-              <label for="message">Tell Us About Your Project <span aria-hidden="true" style="color:var(--gold)">*</span></label>
+              <label for="message">Tell Us About Your Project <span aria-hidden="true" class="req">*</span></label>
               <textarea id="message" name="message" placeholder="Describe your project, timeline, and any questions you have..." required></textarea>
             </div>
 
@@ -666,37 +419,24 @@
             <p class="form-note">We typically respond within 1 business day. Prefer to talk? Call <a href="tel:+16032359189" data-track="phone_click">(603) 235-9189</a>.</p>
 
           </form>
-        </div>
-
-      </div>
     </div>
   </section>
+  </main>
 
-  <!-- ========== FOOTER ========== -->
   <footer>
-    <div class="container footer-inner">
-
-      <div>
-        <div class="footer-logo-name">Craftsman Builders LLC</div>
-        <div class="footer-logo-tag">craftsmanbuildersllc.com</div>
-      </div>
-
-      <ul class="footer-links" aria-label="Footer navigation">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#why">Why Us</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-
-      <div class="footer-divider" role="separator"></div>
-
-      <p class="footer-copy">
-        &copy; <span id="year">2026</span> <span>Craftsman Builders LLC</span> &middot; Bedford, NH &middot; <a href="tel:+16032359189" data-track="phone_click">(603) 235-9189</a>
-      </p>
-
+    <div class="wrap titleblock">
+      <div class="tb-logo"><img src="CB-Logo.svg" alt="Craftsman Builders, established 2025" width="120" height="120" loading="lazy" /></div>
+      <div><small>Builder</small>Craftsman Builders LLC</div>
+      <div><small>Location</small>Bedford, New Hampshire</div>
+      <div><small>Phone</small><a href="tel:+16032359189" data-track="phone_click">(603) 235-9189</a></div>
+      <div><small>Copyright</small><span>&copy; <span id="year">2026</span></span></div>
     </div>
   </footer>
+
+  <div class="callbar">
+    <a href="tel:+16032359189" data-track="phone_click">Call Barry</a>
+    <a href="#contact">Free estimate</a>
+  </div>
 
   <script src="script.js"></script>
 </body>
