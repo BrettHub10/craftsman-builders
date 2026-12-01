@@ -145,7 +145,12 @@ form.addEventListener('submit', async (e) => {
     if (!res.ok || !data.success) throw new Error(data.message || 'Send failed');
     track('generate_lead', { method: 'form', project_type: project || 'unspecified' });
     form.reset();
-    showStatus('ok', `Thanks, ${name.split(' ')[0]}! Your request was sent. Barry will be in touch within one business day.`);
+    const thanks = document.getElementById('thanks');
+    document.getElementById('thanks-name').textContent = `, ${name.split(' ')[0]}`;
+    form.hidden = true;
+    thanks.hidden = false;
+    thanks.focus({ preventScroll: true });
+    thanks.scrollIntoView({ block: 'center' });
   } catch (err) {
     showStatus('err', 'Sorry — something went wrong sending your request. Please call (603) 235-9189 or email info@craftsmanbuildersllc.com.');
   } finally {
