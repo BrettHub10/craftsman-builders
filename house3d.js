@@ -37,10 +37,16 @@
     hex([...F, ...F.map(up)]); hex([...B, ...B.map(up)]);
     tri([x1, y, z1], [x1, y, z0], [x1, yr, zc]); tri([x0, y, z0], [x0, y, z1], [x0, yr, zc]);
   }
+  // glass and doors, lit by the windows and doors service
+  function pane(axis, at, u0, y0, u1, y1) {
+    const keep = cur, a = at + Math.sign(at) * 0.03, P = (u, y) => (axis === 'z' ? [u, y, a] : [a, y, u]);
+    const q = (axis === 'z') === (at > 0) ? [P(u0, y0), P(u1, y0), P(u1, y1), P(u0, y1)] : [P(u1, y0), P(u0, y0), P(u0, y1), P(u1, y1)];
+    part('glass'); tri(q[0], q[1], q[2]); tri(q[0], q[2], q[3]); loop(...q); cur = keep;
+  }
   // window drawn on a wall: axis 'z' (front/back) or 'x' (sides)
   function win(axis, at, u0, y0, u1, y1, cols) {
     const P = (u, y) => (axis === 'z' ? [u, y, at] : [at, y, u]);
-    loop(P(u0, y0), P(u1, y0), P(u1, y1), P(u0, y1));
+    loop(P(u0, y0), P(u1, y0), P(u1, y1), P(u0, y1)); pane(axis, at, u0, y0, u1, y1);
     for (let i = 1; i < cols; i++) { const u = u0 + (u1 - u0) * i / cols; line(P(u, y0), P(u, y1)); }
     line(P(u0, (y0 + y1) / 2), P(u1, (y0 + y1) / 2));
   }
@@ -93,6 +99,8 @@
   box(7.6, 1.05, -8.6, 10.2, 1.2, -6.8); box(8.7, 0.16, -7.9, 9.1, 1.05, -7.5);
   box(6.5, 0.16, -8.1, 7.2, 0.75, -7.3); box(10.6, 0.16, -8.1, 11.3, 0.75, -7.3); box(8.5, 0.16, -9.8, 9.3, 0.75, -9.1);
 
+  pane('z', 5.02, -1.8, 0.6, -0.2, 3.3); pane('z', 2.62, -9.6, 0.4, -8.2, 3); pane('z', -4.02, 6.6, 0.6, 9.6, 3.5);
+
   part('kitchen');
   box(0, 0.55, -4.8, 4.8, 1.7, -3.6); box(3.6, 0.55, -3.6, 4.8, 1.7, 0); box(0, 2.6, -4.8, 4.8, 3.8, -4.2);
   box(0.4, 0.55, -2.2, 2.8, 1.75, -0.9); box(3.5, 0.55, 0, 4.8, 3.4, 1.2);
@@ -116,6 +124,9 @@
     inlaw:     { on: ['inlaw'], pin: [-10.2, 6.1, -0.8] },
     decks:     { on: ['deck'], pin: [-1.2, 2.5, -9.5] },
     patios:    { on: ['patio'], pin: [8.9, 1.2, -7.7] },
+    roofing:   { on: ['roof'], pin: [-3, 9.9, 2.6] },
+    siding:    { on: ['main', 'upper'], pin: [-4.6, 4.5, 5] },
+    windows:   { on: ['glass'], pin: [2.7, 6.1, 5] },
     kitchens:  { on: ['kitchen'], pin: [2.4, 1.75, -2.4] },
     bathrooms: { on: ['bath'], pin: [-4.2, 5.7, -3.2] },
     basements: { on: ['basement'], pin: [-1, -1.5, 4.9] },
